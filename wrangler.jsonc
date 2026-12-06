@@ -5,7 +5,7 @@
   // script of its own. `compatibility_date` is required by Wrangler and is the
   // date the runtime behaviour is pinned to; bump it deliberately.
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "open-textbook",
+  "name": "open-textbook-portal",
   "compatibility_date": "2026-10-11",
   // One origin, and only one. `workers_dev` would otherwise serve the whole
   // collection at open-textbook.<account>.workers.dev, and `preview_urls` would

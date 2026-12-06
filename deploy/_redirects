@@ -1,0 +1,9 @@
+# Legacy paths, moved to the sub-site that now owns them. The splat keeps the
+# rest of the path, so /gcse-maths/higher/... lands on the same book in uk.
+
+/ie-* https://ie.open-textbook.org/ie-:splat 301
+/gcse-* https://uk.open-textbook.org/gcse-:splat 301
+/a-level-* https://uk.open-textbook.org/a-level-:splat 301
+/maths-applied* https://maths.open-textbook.org/maths-applied:splat 301
+/numerical-methods* https://maths.open-textbook.org/numerical-methods:splat 301
+/proofs* https://maths.open-textbook.org/proofs:splat 301

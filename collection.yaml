@@ -1,0 +1,73 @@
+# The umbrella site: open-textbook.org.
+#
+# The landing page is the front door to the three sub-sites, and the terms and
+# acknowledgements are collection pages at this origin. The books themselves are
+# built and served by those sub-sites, not here.
+
+title: Interactive Textbooks
+description: >-
+  Free, interactive textbooks. Every Practise set is checked by a computer. Read
+  online, with nothing to install.
+# The licence covers the whole collection, so it lives here rather than per book.
+# The reader-facing page `About this book` renders it, and LICENSE holds the legal
+# code. Content is CC BY-NC-SA 4.0; the engine source is AGPL-3.0-or-later
+# (LICENSE-CODE); third-party material keeps its own terms.
+licence:
+  name: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+base_url: https://open-textbook.org/
+
+# Theme bundles live in the engine's themes/. Each is a full light and dark
+# palette plus its typography; a book contributes its subject tint on top. The
+# reader's choice is shared across every sub-site and this landing page.
+default_theme: editorial
+themes:
+  # calm
+  - editorial
+  - clean
+  - harbour
+  - chalk
+  - projector
+  # vivid
+  - neon
+  - phosphor
+  - glass
+  - blueprint
+# A layout owns geometry: size, spacing, measure and grid. A theme owns colour and
+# type, so the two are chosen separately. Each id needs
+# assets/stylesheets/layouts/<id>.css. The reader's Layout choice appears only
+# when more than one is listed.
+default_layout: matrix
+layouts:
+  - id: matrix
+    title: Matrix
+    description: Books sit in a grid under each qualification, so you can compare them at a glance.
+  - id: ledger
+    title: Ledger
+    description: Every book sits on one line, so you can scan the list quickly.
+  - id: focus
+    title: Focus
+    description: One book on each row and larger text, so you can read calmly for longer.
+  - id: notebook
+    title: Notebook
+    description: Big headings and rounded cards, so each page feels like a friendly notebook.
+  - id: atlas
+    title: Atlas
+    description: Short lists side by side in columns, so you can see every book at once.
+
+# Set to false to withdraw the theme menu from the landing page while keeping the
+# reader's choice working.
+theme_selector: true
+
+# The sub-sites this portal sends readers to. Each owns its own books and build;
+# this origin owns only the landing page, terms and acknowledgements.
+books:
+  - id: ie
+    title: Irish curriculum
+    base_url: https://ie.open-textbook.org/
+  - id: uk
+    title: UK curriculum
+    base_url: https://uk.open-textbook.org/
+  - id: maths
+    title: Maths, proofs and methods
+    base_url: https://maths.open-textbook.org/

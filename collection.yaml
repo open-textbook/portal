@@ -65,9 +65,12 @@ books:
   - id: ie
     title: Irish curriculum
     base_url: https://ie.open-textbook.org/
+    description: Junior Cycle and Leaving Certificate maths, applied maths and physics.
   - id: uk
     title: UK curriculum
     base_url: https://uk.open-textbook.org/
+    description: GCSE and A-level maths and physics.
   - id: maths
     title: Maths, proofs and methods
     base_url: https://maths.open-textbook.org/
+    description: Applied maths, numerical methods and the proofs behind the formulas.

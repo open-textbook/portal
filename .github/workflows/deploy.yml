@@ -18,10 +18,12 @@ concurrency:
 
 jobs:
   site:
-    uses: open-textbook/engine/.github/workflows/reusable-deploy.yml@v1
+    uses: open-textbook/engine/.github/workflows/reusable-deploy.yml@dda9c9974fdd2c4a25597ded5d2994b6e2d0cb94
+    secrets:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
     with:
       worker: open-textbook
       # Workers static assets reads _redirects beside the asset directory, and
       # the engine builds that directory as site/.
       copy-into-site: deploy/_redirects:_redirects
-    secrets: inherit
